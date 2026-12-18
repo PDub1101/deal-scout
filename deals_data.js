@@ -1,12 +1,12 @@
 window.DEAL_DATA = {
   "metadata": {
-    "last_scan_time": "December 17, 2026 at 06:21 PM",
+    "last_scan_time": "December 17, 2026 at 11:48 PM",
     "total_corridors": 9,
-    "live_verified_count": 0,
-    "qualified_deals_count": 2,
-    "total_savings_opportunity": 0.0,
-    "max_single_savings": 0.0,
-    "average_flight_price": 342.2,
+    "live_verified_count": 7,
+    "qualified_deals_count": 4,
+    "total_savings_opportunity": 220.0,
+    "max_single_savings": 104,
+    "average_flight_price": 295.1,
     "system_status": "Operational & Live Market Connected",
     "model_engine": "Google Flights Real-Time Ingestion + Gemini Gotcha Auditor + 90-Day Percentile Radar"
   },
@@ -25,43 +25,46 @@ window.DEAL_DATA = {
       "end_date": "2027-01-05",
       "duration_nights": 14,
       "duration_label": "14 Nights (Lowest Holiday Rate)",
-      "airline": "Delta Air Lines",
-      "price": 548,
+      "airline": "Frontier Airlines",
+      "price": 410,
       "target_price": 280,
       "max_acceptable_price": 360,
-      "stops": 0,
-      "layover_hrs": 0,
-      "connection": null,
-      "departure_time": "8:40 AM",
-      "arrival_time": "11:15 AM",
-      "flight_duration_hrs": "4h 35m",
-      "cabin": "Main Cabin (Direct Nonstop)",
+      "stops": 1,
+      "layover_hrs": 0.5,
+      "connection": "LAS",
+      "departure_time": "8:40 PM",
+      "arrival_time": "1:56 PM",
+      "flight_duration_hrs": "6h 07m",
+      "cabin": "Economy (1 stop via LAS \u2022 Airbus A321neo)",
       "booking_url": "https://www.google.com/travel/flights?q=flights+from+ATL+to+SLC+on+2026-12-22+through+2027-01-05",
       "kayak_url": "https://www.kayak.com/flights/ATL-SLC/2026-12-22/2027-01-05",
-      "notes": "Lowest holiday fare into Wasatch Range. Peak Christmas rates drop significantly on these dates.",
-      "is_live": false,
-      "quote_source": "Benchmark (Route unavailable on Google Flights)",
+      "notes": "Cheapest flight ($410). Nonstop direct available at $1049.",
+      "is_live": true,
+      "quote_source": "Lowest Live Google Flights Fare",
       "stats": {
-        "percentile_rank": 97.8,
+        "percentile_rank": 50.6,
         "min_price": 215,
         "max_price": 929,
         "median_price": 408,
         "avg_price": 401.35,
-        "price_score": 0.466,
+        "price_score": 0.273,
         "is_deal": false,
-        "tier": "OVERPRICED",
+        "tier": "AVERAGE",
         "estimated_savings": 0.0
       },
       "audit": {
         "verdict": "WAIT / PASS",
-        "baggage_status": "Standard Main Cabin: Overhead roller carry-on & personal item included",
-        "gotchas": [],
-        "positive_highlights": [
-          "Nonstop direct service (4h 35m) with zero layover disruption risk",
-          "Full Main Cabin ticket on Delta Air Lines with standard seat choice & carry-on bag",
-          "Peak holiday window: high demand period where seat inventory drops rapidly"
+        "baggage_status": "$45+ Carry-on Fee (Personal item only included)",
+        "gotchas": [
+          "Unbundled fare means overhead carry-on and checked bags cost extra",
+          "Ultra-tight 30-minute connection in Las Vegas (LAS) risks winter misconnects",
+          "Pricing sits at the 50.6th percentile with zero estimated savings vs median",
+          "Operated on a tight redeye/evening schedule with a total travel time exceeding 6 hours"
         ],
-        "rationale": "Fare sits near median historical levels ($408). Recommend tracking this corridor for typical fare dips 4-6 weeks out."
+        "positive_highlights": [
+          "Flown on an Airbus A321neo modern aircraft"
+        ],
+        "rationale": "At the 50.6th percentile with zero savings during peak holiday dates, this fare offers mediocre value for an ultra-low-cost carrier. Adding mandatory baggage fees and enduring a risky 30-minute connection in Las Vegas makes passing on this option the smarter move."
       },
       "history_90d": [
         313,
@@ -77,7 +80,7 @@ window.DEAL_DATA = {
         350,
         548,
         337,
-        548
+        410
       ]
     },
     {
@@ -94,43 +97,44 @@ window.DEAL_DATA = {
       "end_date": "2027-01-06",
       "duration_nights": 14,
       "duration_label": "14 Nights (2 Free Bags for Skis)",
-      "airline": "Delta Air Lines",
-      "price": 440,
+      "airline": "Frontier Airlines",
+      "price": 410,
       "target_price": 440,
       "max_acceptable_price": 500,
-      "stops": 0,
-      "layover_hrs": 0,
-      "connection": null,
-      "departure_time": "11:00 AM",
-      "arrival_time": "2:30 PM",
-      "flight_duration_hrs": "3h 30m",
-      "cabin": "Main Cabin",
+      "stops": 1,
+      "layover_hrs": 0.5,
+      "connection": "LAX",
+      "departure_time": "4:52 PM",
+      "arrival_time": "10:49 AM",
+      "flight_duration_hrs": "7h 06m",
+      "cabin": "Economy (1 stop via LAX \u2022 Airbus A321neo)",
       "booking_url": "https://www.google.com/travel/flights?q=flights+from+ATL+to+SLC+on+2026-12-23+through+2027-01-06",
       "kayak_url": "https://www.kayak.com/flights/ATL-SLC/2026-12-23/2027-01-06",
-      "notes": "Southwest includes 2 free checked bags (ideal for ski & snowboard gear without extra bag fees).",
-      "is_live": false,
-      "quote_source": "Benchmark (Route unavailable on Google Flights)",
+      "notes": "Cheapest flight ($410). Nonstop direct available at $1049.",
+      "is_live": true,
+      "quote_source": "Lowest Live Google Flights Fare",
       "stats": {
-        "percentile_rank": 100.0,
+        "percentile_rank": 80.0,
         "min_price": 208,
         "max_price": 440,
         "median_price": 290.0,
         "avg_price": 317.57,
-        "price_score": 1.0,
+        "price_score": 0.871,
         "is_deal": false,
         "tier": "OVERPRICED",
         "estimated_savings": 0.0
       },
       "audit": {
         "verdict": "BUY NOW",
-        "baggage_status": "Standard Main Cabin: Overhead roller carry-on & personal item included",
-        "gotchas": [],
+        "baggage_status": "Unbundled Fare: Overhead carry-on roller incurs $45\u2013$65 fee each way",
+        "gotchas": [
+          "Tight 0.5h layover connection in LAX \u2014 high missed connection risk",
+          "Ultra-low-cost carrier: seat selection, overhead carry-on bags, and water cost extra"
+        ],
         "positive_highlights": [
-          "Nonstop direct service (3h 30m) with zero layover disruption risk",
-          "Full Main Cabin ticket on Delta Air Lines with standard seat choice & carry-on bag",
           "Peak holiday window: high demand period where seat inventory drops rapidly"
         ],
-        "rationale": "Rare price bottom for Delta Air Lines during Christmas Ski (Southwest 2 Free Bags), ranking in the lowest 100.0% of historical fares ($$0 below median). Secure this seat before fares surge."
+        "rationale": "Rare price bottom for Frontier Airlines during Christmas Ski (Southwest 2 Free Bags), ranking in the lowest 80.0% of historical fares ($$0 below median). Secure this seat before fares surge."
       },
       "history_90d": [
         288,
@@ -146,7 +150,7 @@ window.DEAL_DATA = {
         310,
         310,
         330,
-        440
+        410
       ]
     },
     {
@@ -192,13 +196,16 @@ window.DEAL_DATA = {
       },
       "audit": {
         "verdict": "WAIT / PASS",
-        "baggage_status": "Standard Main Cabin: Overhead roller carry-on & personal item included",
-        "gotchas": [],
-        "positive_highlights": [
-          "Nonstop direct service (4h 35m) with zero layover disruption risk",
-          "Full Main Cabin ticket on Delta Air Lines with standard seat choice & carry-on bag"
+        "baggage_status": "Free Overhead Roller Included",
+        "gotchas": [
+          "52.8th historical percentile indicates pricing is sitting right at the median",
+          "Summer hiking peak demand to SLC may experience upward price pressure closer to departure"
         ],
-        "rationale": "Fare sits near median historical levels ($380). Recommend tracking this corridor for typical fare dips 4-6 weeks out."
+        "positive_highlights": [
+          "Direct nonstop routing operated by Delta Air Lines in Main Cabin",
+          "Convenient afternoon departure and arrival times with zero stops"
+        ],
+        "rationale": "At the 52.8th historical percentile, this $380 roundtrip fare represents neutral market pricing rather than an actionable discount. Since it sits right at the median, waiting for a minor fare dip or monitoring alternative dates is advised unless your schedule is strictly fixed."
       },
       "history_90d": [
         380,
@@ -259,19 +266,17 @@ window.DEAL_DATA = {
         "estimated_savings": 14
       },
       "audit": {
-        "verdict": "FAIR VALUE",
-        "baggage_status": "Free Overhead Roller Included (Main Cabin allowance)",
+        "verdict": "WAIT / PASS",
+        "baggage_status": "Standard Main Cabin: Overhead roller carry-on & personal item included",
         "gotchas": [
-          "Regional jet (CRJ-900) requires gate valet pink-tag for standard roller bags",
-          "Priced at the 49.4th percentile, meaning it is right at historical median rather than a deep discount",
-          "Holiday semester break peak travel dates"
+          "Regional jet (CRJ-900): standard roller carry-ons require complimentary gate valet-check"
         ],
         "positive_highlights": [
-          "Nonstop direct flight with a very short travel time of under an hour",
-          "Operated by Delta Connection (SkyWest) with standard Main Cabin ticket perks",
-          "Saves an estimated $14 compared to typical seasonal median pricing for this route"
+          "Nonstop direct service (0h 57m) with zero layover disruption risk",
+          "Full Main Cabin ticket on Delta Connection (SkyWest) with standard seat choice & carry-on bag",
+          "Peak holiday window: high demand period where seat inventory drops rapidly"
         ],
-        "rationale": "At the 49.4th percentile during the peak holiday travel window, this fare sits right at the historical median. Given the convenience of a nonstop regional jet and included carry-on privileges, it is a solid fair-value option that you can lock in now to avoid holiday inventory tightening."
+        "rationale": "Fare sits near median historical levels ($222). Recommend tracking this corridor for typical fare dips 4-6 weeks out."
       },
       "history_90d": [
         208,
@@ -304,42 +309,45 @@ window.DEAL_DATA = {
       "end_date": "2027-07-12",
       "duration_nights": 3,
       "duration_label": "3 Nights (Weekend Shuttle)",
-      "airline": "Delta Air Lines",
-      "price": 224,
+      "airline": "Frontier Airlines",
+      "price": 418,
       "target_price": 115,
       "max_acceptable_price": 160,
-      "stops": 0,
-      "layover_hrs": 0,
-      "connection": null,
-      "departure_time": "12:10 PM",
-      "arrival_time": "1:22 PM",
-      "flight_duration_hrs": "1h 12m",
-      "cabin": "Main Cabin (Nonstop Direct)",
+      "stops": 1,
+      "layover_hrs": 0.5,
+      "connection": "BWI",
+      "departure_time": "9:43 AM",
+      "arrival_time": "3:04 PM",
+      "flight_duration_hrs": "3h 41m",
+      "cabin": "Economy (1 stop via BWI \u2022 Airbus A321neo)",
       "booking_url": "https://www.google.com/travel/flights?q=flights+from+ATL+to+CLT+on+2027-07-09+through+2027-07-12",
       "kayak_url": "https://www.kayak.com/flights/ATL-CLT/2027-07-09/2027-07-12",
-      "notes": "High frequency Southeast corporate/leisure shuttle route. Nonstop under 1 hr 15 mins.",
-      "is_live": false,
-      "quote_source": "Benchmark (Route unavailable on Google Flights)",
+      "notes": "Cheapest flight ($418). Nonstop direct available at $571.",
+      "is_live": true,
+      "quote_source": "Lowest Live Google Flights Fare",
       "stats": {
-        "percentile_rank": 47.2,
+        "percentile_rank": 92.1,
         "min_price": 134,
         "max_price": 571,
         "median_price": 239,
         "avg_price": 302,
-        "price_score": 0.206,
+        "price_score": 0.65,
         "is_deal": false,
-        "tier": "AVERAGE",
-        "estimated_savings": 15
+        "tier": "OVERPRICED",
+        "estimated_savings": 0.0
       },
       "audit": {
         "verdict": "WAIT / PASS",
-        "baggage_status": "Standard Main Cabin: Overhead roller carry-on & personal item included",
-        "gotchas": [],
-        "positive_highlights": [
-          "Nonstop direct service (1h 12m) with zero layover disruption risk",
-          "Full Main Cabin ticket on Delta Air Lines with standard seat choice & carry-on bag"
+        "baggage_status": "$45+ Carry-on Fee",
+        "gotchas": [
+          "Unbundled carry-on and checked bag fees on Frontier",
+          "Extremely overpriced at the 92.1th percentile for a short regional corridor",
+          "Unnecessary 1-stop connection via BWI for a short ATL-CLT distance resulting in backtracking"
         ],
-        "rationale": "Fare sits near median historical levels ($239). Recommend tracking this corridor for typical fare dips 4-6 weeks out."
+        "positive_highlights": [
+          "Flown on an Airbus A321neo"
+        ],
+        "rationale": "At the 92.1st percentile ($418), this itinerary is severely overpriced for a short regional corridor and features an inefficient routing through BWI. You should wait or look for nonstop alternatives on Delta or American Airlines."
       },
       "history_90d": [
         418,
@@ -355,7 +363,7 @@ window.DEAL_DATA = {
         418,
         418,
         418,
-        224
+        418
       ]
     },
     {
@@ -372,46 +380,48 @@ window.DEAL_DATA = {
       "end_date": "2027-01-05",
       "duration_nights": 14,
       "duration_label": "14 Nights (Budget Ski Window)",
-      "airline": "American Airlines",
-      "price": 580,
+      "airline": "Southwest Airlines",
+      "price": 395,
       "target_price": 380,
       "max_acceptable_price": 450,
-      "stops": 0,
-      "layover_hrs": 0,
-      "connection": null,
-      "departure_time": "10:45 AM",
-      "arrival_time": "1:25 PM",
-      "flight_duration_hrs": "4h 40m",
-      "cabin": "Main Cabin (Transcon Direct)",
+      "stops": 1,
+      "layover_hrs": 0.5,
+      "connection": "MDW",
+      "departure_time": "7:25 PM",
+      "arrival_time": "1:05 AM",
+      "flight_duration_hrs": "5h 40m",
+      "cabin": "Economy (1 stop via MDW \u2022 Boeing 737)",
       "booking_url": "https://www.google.com/travel/flights?q=flights+from+CLT+to+SLC+on+2026-12-22+through+2027-01-05",
       "kayak_url": "https://www.kayak.com/flights/CLT-SLC/2026-12-22/2027-01-05",
-      "notes": "Lowest holiday ski rate from Charlotte. Saves over $500 compared to peak Sunday departures.",
-      "is_live": false,
-      "quote_source": "Benchmark (Route unavailable on Google Flights)",
+      "notes": "Cheapest flight ($395). Nonstop direct available at $686.",
+      "is_live": true,
+      "quote_source": "Lowest Live Google Flights Fare",
       "stats": {
-        "percentile_rank": 92.1,
+        "percentile_rank": 7.9,
         "min_price": 352,
         "max_price": 983,
         "median_price": 444,
         "avg_price": 477.46,
-        "price_score": 0.361,
-        "is_deal": false,
-        "tier": "OVERPRICED",
-        "estimated_savings": 0.0
+        "price_score": 0.068,
+        "is_deal": true,
+        "tier": "STRONG BUY",
+        "estimated_savings": 49
       },
       "audit": {
         "verdict": "BUY NOW",
-        "baggage_status": "Free Overhead Roller Included",
+        "baggage_status": "2 Bags Free (Southwest standard policy)",
         "gotchas": [
-          "92.1th percentile historical pricing indicates an expensive peak holiday window",
-          "Christmas Ski Week pricing rarely drops closer to departure"
+          "Winter connection risk at MDW (Chicago Midway) during Christmas peak week",
+          "Very tight 30-minute layover at MDW increases misconnect risk",
+          "Late arrival into SLC at 1:05 AM requiring late-night ground transport",
+          "Operated on a Boeing 737 with Southwest's open-seating policy"
         ],
         "positive_highlights": [
-          "Nonstop direct service saves hours of transit time during winter travel",
-          "American Airlines Main Cabin includes standard overhead carry-on and personal item",
-          "Desirable daytime departure and arrival schedule avoiding red-eye fatigue"
+          "7.9th percentile historical pricing representing exceptional value for Christmas week",
+          "Includes two free checked bags saving up to $160+ roundtrip",
+          "Estimated savings of $49 vs median historical fares for this holiday corridor"
         ],
-        "rationale": "Even though this fare sits in the upper historical percentiles, booking immediately is essential to lock in direct holiday availability during peak Christmas ski week. Waiting will only expose you to higher ticket prices or flight sell-outs as inventory depletes."
+        "rationale": "At the 7.9th percentile for Christmas week, this $395 fare is an exceptional holiday value that easily justifies locking in now. However, the ultra-tight 30-minute winter connection at Chicago Midway (MDW) demands swift navigation to avoid holiday travel delays."
       },
       "history_90d": [
         430,
@@ -427,7 +437,7 @@ window.DEAL_DATA = {
         443,
         580,
         580,
-        580
+        395
       ]
     },
     {
@@ -444,45 +454,42 @@ window.DEAL_DATA = {
       "end_date": "2027-01-19",
       "duration_nights": 4,
       "duration_label": "4 Nights (Long Weekend)",
-      "airline": "Delta Air Lines",
-      "price": 240,
+      "airline": "Frontier Airlines",
+      "price": 160,
       "target_price": 185,
       "max_acceptable_price": 240,
-      "stops": 0,
-      "layover_hrs": 0,
-      "connection": null,
-      "departure_time": "2:30 PM",
+      "stops": 1,
+      "layover_hrs": 0.5,
+      "connection": "DFW",
+      "departure_time": "7:37 AM",
       "arrival_time": "4:00 PM",
-      "flight_duration_hrs": "3h 30m",
-      "cabin": "Main Cabin (Direct Nonstop)",
+      "flight_duration_hrs": "4h 58m",
+      "cabin": "Economy (1 stop via DFW \u2022 Airbus A321neo)",
       "booking_url": "https://www.google.com/travel/flights?q=flights+from+ATL+to+DEN+on+2027-01-15+through+2027-01-19",
       "kayak_url": "https://www.kayak.com/flights/ATL-DEN/2027-01-15/2027-01-19",
-      "notes": "Quick ski escape to Summit County / Winter Park via Denver. Winter weather connection caution at DEN.",
-      "is_live": false,
-      "quote_source": "Benchmark (Route unavailable on Google Flights)",
+      "notes": "Cheapest flight ($160). Nonstop direct available at $186.",
+      "is_live": true,
+      "quote_source": "Lowest Live Google Flights Fare",
       "stats": {
-        "percentile_rank": 65.2,
+        "percentile_rank": 15.7,
         "min_price": 137,
         "max_price": 337,
         "median_price": 227,
         "avg_price": 219.35,
-        "price_score": 0.515,
+        "price_score": 0.115,
         "is_deal": false,
-        "tier": "AVERAGE",
-        "estimated_savings": 0.0
+        "tier": "GOOD VALUE",
+        "estimated_savings": 67
       },
       "audit": {
-        "verdict": "WAIT / PASS",
-        "baggage_status": "Free Overhead Roller Included",
+        "verdict": "BUY NOW",
+        "baggage_status": "Unbundled Fare: Overhead carry-on roller incurs $45\u2013$65 fee each way",
         "gotchas": [
-          "Historical 65.2nd percentile price indicates the fare is inflated for the holiday period",
-          "MLK weekend demand keeps prices elevated with room to drop or find better alternatives"
+          "Tight 0.5h layover connection in DFW \u2014 high missed connection risk",
+          "Ultra-low-cost carrier: seat selection, overhead carry-on bags, and water cost extra"
         ],
-        "positive_highlights": [
-          "Direct nonstop routing provides optimal travel time of 3h 30m",
-          "Delta Air Lines Main Cabin includes standard overhead carry-on and personal item"
-        ],
-        "rationale": "At the 65.2nd percentile, this $240 fare is too steep for an off-peak baseline, though MLK weekend demand offers some holiday cushion. Wait for flash sales or alternative carrier drops before locking in."
+        "positive_highlights": [],
+        "rationale": "Rare price bottom for Frontier Airlines during MLK Long Weekend Ski, ranking in the lowest 15.7% of historical fares ($$67 below median). Secure this seat before fares surge."
       },
       "history_90d": [
         160,
@@ -498,7 +505,7 @@ window.DEAL_DATA = {
         153,
         240,
         267,
-        240
+        160
       ]
     },
     {
@@ -515,47 +522,43 @@ window.DEAL_DATA = {
       "end_date": "2027-03-16",
       "duration_nights": 4,
       "duration_label": "4 Nights (Spring Break)",
-      "airline": "Delta Air Lines",
-      "price": 180,
+      "airline": "Frontier Airlines",
+      "price": 64,
       "target_price": 110,
       "max_acceptable_price": 150,
       "stops": 0,
-      "layover_hrs": 0,
+      "layover_hrs": 0.0,
       "connection": null,
-      "departure_time": "10:15 AM",
-      "arrival_time": "11:40 AM",
-      "flight_duration_hrs": "1h 25m",
-      "cabin": "Main Cabin (Direct Nonstop)",
+      "departure_time": "10:13 PM",
+      "arrival_time": "11:51 PM",
+      "flight_duration_hrs": "1h 38m",
+      "cabin": "Economy (Direct Nonstop \u2022 Airbus A320neo)",
       "booking_url": "https://www.google.com/travel/flights?q=flights+from+ATL+to+MCO+on+2027-03-12+through+2027-03-16",
       "kayak_url": "https://www.kayak.com/flights/ATL-MCO/2027-03-12/2027-03-16",
       "notes": "Nonstop 1 hour 20 min flight. Very high Spring Break family volume.",
-      "is_live": false,
-      "quote_source": "Benchmark (Route unavailable on Google Flights)",
+      "is_live": true,
+      "quote_source": "Lowest Live Google Flights Fare",
       "stats": {
-        "percentile_rank": 70.8,
+        "percentile_rank": 0.0,
         "min_price": 79,
         "max_price": 263,
         "median_price": 168,
         "avg_price": 167.17,
-        "price_score": 0.549,
-        "is_deal": false,
-        "tier": "OVERPRICED",
-        "estimated_savings": 0.0
+        "price_score": 0.0,
+        "is_deal": true,
+        "tier": "STRONG BUY",
+        "estimated_savings": 104
       },
       "audit": {
-        "verdict": "WAIT / Pass",
-        "baggage_status": "Free Overhead Roller Included",
+        "verdict": "BUY NOW",
+        "baggage_status": "Unbundled Fare: Overhead carry-on roller incurs $45\u2013$65 fee each way",
         "gotchas": [
-          "High historical pricing sitting at the 70.8th percentile for this route",
-          "Peak Spring Break travel window inflating baseline demand",
-          "Zero estimated savings compared to historical median"
+          "Ultra-low-cost carrier: seat selection, overhead carry-on bags, and water cost extra"
         ],
         "positive_highlights": [
-          "Convenient nonstop direct flight under 1.5 hours",
-          "Delta Main Cabin includes a standard carry-on and personal item",
-          "Desirable mid-morning departure time of 10:15 AM"
+          "Nonstop direct service (1h 38m) with zero layover disruption risk"
         ],
-        "rationale": "At the 70.8th percentile during Spring Break, this $180 fare offers zero savings against the historical median. Unless your dates are completely inflexible, you should monitor for fare drops or consider alternative carrier options before locking this in."
+        "rationale": "Rare price bottom for Frontier Airlines during Spring Break Florida Getaway, ranking in the lowest 0.0% of historical fares ($$104 below median). Secure this seat before fares surge."
       },
       "history_90d": [
         79,
@@ -571,7 +574,7 @@ window.DEAL_DATA = {
         79,
         84,
         138,
-        180
+        64
       ]
     },
     {
@@ -588,46 +591,42 @@ window.DEAL_DATA = {
       "end_date": "2027-04-12",
       "duration_nights": 3,
       "duration_label": "3 Nights (Weekend Escape)",
-      "airline": "American Airlines",
-      "price": 280,
+      "airline": "Frontier Airlines",
+      "price": 211,
       "target_price": 140,
       "max_acceptable_price": 195,
-      "stops": 0,
-      "layover_hrs": 0,
-      "connection": null,
-      "departure_time": "11:50 AM",
-      "arrival_time": "1:55 PM",
-      "flight_duration_hrs": "2h 05m",
-      "cabin": "Main Cabin (Direct Nonstop Hub)",
+      "stops": 1,
+      "layover_hrs": 0.5,
+      "connection": "IAH",
+      "departure_time": "5:28 PM",
+      "arrival_time": "2:43 PM",
+      "flight_duration_hrs": "5h 29m",
+      "cabin": "Economy (1 stop via IAH \u2022 Airbus A321neo)",
       "booking_url": "https://www.google.com/travel/flights?q=flights+from+CLT+to+MIA+on+2027-04-09+through+2027-04-12",
       "kayak_url": "https://www.kayak.com/flights/CLT-MIA/2027-04-09/2027-04-12",
-      "notes": "American hub-to-hub direct corridor. 2-hour nonstop flight.",
-      "is_live": false,
-      "quote_source": "Benchmark (Route unavailable on Google Flights)",
+      "notes": "Cheapest flight ($211). Nonstop direct available at $599.",
+      "is_live": true,
+      "quote_source": "Lowest Live Google Flights Fare",
       "stats": {
-        "percentile_rank": 57.3,
+        "percentile_rank": 25.8,
         "min_price": 163,
         "max_price": 685,
         "median_price": 262,
         "avg_price": 330.55,
-        "price_score": 0.224,
+        "price_score": 0.092,
         "is_deal": false,
-        "tier": "AVERAGE",
-        "estimated_savings": 0.0
+        "tier": "GOOD VALUE",
+        "estimated_savings": 51
       },
       "audit": {
-        "verdict": "WAIT / PASS",
-        "baggage_status": "Free Overhead Roller Included",
+        "verdict": "FAIR VALUE",
+        "baggage_status": "Unbundled Fare: Overhead carry-on roller incurs $45\u2013$65 fee each way",
         "gotchas": [
-          "57.3th percentile historical price indicates inflated mid-tier pricing rather than a true bargain",
-          "No estimated savings versus the route median ($0.0 savings)"
+          "Tight 0.5h layover connection in IAH \u2014 high missed connection risk",
+          "Ultra-low-cost carrier: seat selection, overhead carry-on bags, and water cost extra"
         ],
-        "positive_highlights": [
-          "American Airlines Main Cabin includes standard overhead carry-on and personal item",
-          "Nonstop direct hub flight with an ideal midday departure time (11:50 AM departure, 2h 05m duration)",
-          "Zero stops eliminates winter hub connection and delay risks"
-        ],
-        "rationale": "At the 57.3th historical percentile, this fare sits right at the median market rate without any built-in savings. Since you have ample lead time until April 2027, you should wait for a fare drop as this price does not currently represent a compelling deal."
+        "positive_highlights": [],
+        "rationale": "Competitive rate of $211 for Frontier Airlines over Apr 9, 2027 \u2013 Apr 12, 2027. A reasonable buy if travel dates are fixed."
       },
       "history_90d": [
         470,
@@ -643,7 +642,7 @@ window.DEAL_DATA = {
         492,
         444,
         463,
-        280
+        211
       ]
     }
   ]
